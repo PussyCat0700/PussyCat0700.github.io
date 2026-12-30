@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://pussycat0700.github.io/">
 <link rel="alternate" hreflang="en" href="https://pussycat0700.github.io/">
 <link rel="alternate" hreflang="zh-CN" href="https://pussycat0700.github.io/?lang=zh">
+<link rel="icon" type="image/svg+xml" sizes="any" href="data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%2732%27%20height=%2732%27/%3E">
 <meta name="theme-color" content="#fcfaf5">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Yifan Liu 刘一凡 · Shanghai Jiao Tong University">
@@ -40,6 +41,8 @@ nav{width:100%}
 .lang svg{vertical-align:-4px;margin-right:7px}
 #intro{display:grid;grid-template-columns:minmax(0,1fr) min(22.5%,245px);column-gap:clamp(45px,6.2vw,94px);padding:49px 0 51px;align-items:center}
 .identity,.summary{grid-column:1}
+.identity{align-self:end}
+.summary{align-self:start}
 .portrait{grid-column:2;grid-row:1/3;align-self:center}
 .portrait img{display:block;width:100%;height:auto;border-radius:6px}
 h2{font-family:var(--serif);font-weight:400;line-height:1.12}
@@ -50,8 +53,6 @@ h1 .local span{font:inherit;letter-spacing:inherit;white-space:nowrap}
 .who{margin-top:19px}
 .who a{font-weight:600}
 .who a[href*="hantek"],.who a[href*="LUMIA"],.who a[href*="www.sjtu"]{white-space:nowrap}
-.summary a{white-space:nowrap}
-.summary p{margin-top:14px;color:var(--sub)}
 .contacts{margin-top:24px;flex-wrap:wrap;gap:12px 26px}
 .contacts a,.info a,.paper .res a,.section-head>a,footer a{color:var(--link);display:inline-flex;align-items:center;gap:6px}
 .contacts a:hover,.info a:hover,.paper .res a:hover,.section-head>a:hover,footer a:hover,.paper h3 a:hover{color:var(--warm)}
@@ -93,11 +94,11 @@ html[lang=zh-CN] #intro p,html[lang=zh-CN] .entry:not(.paper) p{line-height:1.8}
  nav{gap:19px;font-size:14px}
  #intro{padding:32px 0;grid-template-columns:minmax(0,1fr) 24%;column-gap:24px}
  .portrait{grid-row:1;align-self:center}
+ .identity{align-self:center}
  .summary{grid-column:1/-1}
  #intro p{font-size:16px}
  h1{font-size:clamp(27px,5.4vw,36px)}
  .who{margin-top:13px}
- .summary p{margin-top:13px}
  .contacts{margin-top:21px;font-size:15px}
  .section-head{flex-wrap:wrap;gap:12px;margin:0 0 2px}
  section+section{padding:24px 0 36px}
@@ -141,12 +142,10 @@ html[lang=zh-CN] #intro p,html[lang=zh-CN] .entry:not(.paper) p{line-height:1.8}
 <section id="intro">
 <div class="identity">
 <h1><span class="local" lang="en"><span>Yifan Liu</span> <span lang="zh-CN">刘一凡</span></span><span class="local" lang="zh-CN"><span>刘一凡</span> <span lang="en">Yifan Liu</span></span></h1>
-<p class="who"><span class="local" lang="en">I’m a PhD student in computer science at <a href="https://en.sjtu.edu.cn/">Shanghai Jiao Tong University</a>, advised by <a href="https://hantek.github.io/">Prof. Zhouhan Lin</a> in the <a href="https://github.com/LUMIA-Group">LUMIA Lab</a>. I received my bachelor’s degree in software engineering from Sichuan University.</span><span class="local" lang="zh-CN">我是<a href="https://www.sjtu.edu.cn/">上海交通大学</a>计算机科学与技术专业博士生，在 <a href="https://github.com/LUMIA-Group">LUMIA Lab</a> 师从<a href="https://hantek.github.io/">林洲汉教授</a>。本科毕业于四川大学软件工程专业。</span></p>
+<p class="who"><span class="local" lang="en">I’m a PhD student in computer science at <a href="https://en.sjtu.edu.cn/">Shanghai Jiao Tong University</a>, advised by <a href="https://hantek.github.io/">Prof. Zhouhan Lin</a> in the <a href="https://github.com/LUMIA-Group">LUMIA Lab</a>. My early work focused on reconstructing speech from silent video. During internships at Shanghai AI Laboratory and Shopee, my interests shifted from multimodal learning to the role of data in training large language models. I now study how to combine human-written and synthetic text during pretraining and mid-training to help models learn new skills while retaining earlier ones.</span><span class="local" lang="zh-CN">我是<a href="https://www.sjtu.edu.cn/">上海交通大学</a> <a href="https://github.com/LUMIA-Group">LUMIA Lab</a> 的计算机科学与技术博士生，师从<a href="https://hantek.github.io/">林洲汉教授</a>。我最初研究如何从无声视频中还原语音。在上海人工智能实验室和虾皮实习期间，我的研究兴趣逐渐从多模态学习转向大模型训练中的数据选择。我现在关注如何在预训练和中训练中搭配自然语料与合成数据，让模型学会新技能，同时保留已有能力。</span></p>
 </div>
 <figure class="portrait"><img src="portrait.png" alt="Yifan Liu 刘一凡" width="490" height="619" fetchpriority="high"></figure>
 <div class="summary">
-<p><span class="local" lang="en">I study how training data shapes what large language models learn and retain. I contributed to data analysis for the <a href="https://arxiv.org/pdf/2609.10715#page=33">NCP-ArchPreview</a> technical report and led early experiments on pretraining data mixtures. I also study how to improve factual question answering during mid-training while preserving coding and math skills. My systems work focuses on long-context training and numerical stability.</span><span class="local" lang="zh-CN">我主要研究大模型预训练与中训练的数据配方，关注模型在学习新能力时如何保留已有能力。我参与了 <a href="https://arxiv.org/pdf/2609.10715#page=33">NCP-ArchPreview</a> 技术报告的数据分析，主导了早期预训练配方搜索。中训练阶段，我和团队一起调整数据配比，在兼顾编程与数学能力的同时改善事实问答表现。我也参与了长文本训练加速与数值稳定性优化。</span></p>
-<p><span class="local" lang="en">During my internship at Shopee, I built a pipeline to generate legal questions and verify answers against the original statutes. The team used these examples in mid-training. Previously, I worked on reasoning and multimodal forgery detection at Shanghai AI Laboratory.</span><span class="local" lang="zh-CN">在虾皮实习期间，我从模型答错的法律问题入手，独立完成法条筛选、案例生成与答案核验。团队将这批合成问答数据用于正式中训练。此前，我在上海人工智能实验室从事推理后训练与多模态鉴伪研究。</span></p>
 <div class="contacts">
 <a href="mailto:yifan.liu@sjtu.edu.cn"><svg aria-hidden="true" width="17" height="16" viewBox="0 0 22 18" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="1.4" y="1.75" width="19" height="14.5" rx="1.8"/><path d="m2 3 9 7 9-7"/></svg>yifan.liu@sjtu.edu.cn</a>
 <a href="https://scholar.google.com/citations?user=nnD1aqEAAAAJ&amp;hl=en">Google Scholar<svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10"/></svg></a>
