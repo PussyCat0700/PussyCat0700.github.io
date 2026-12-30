@@ -1,7 +1,363 @@
-<!DOCTYPE html>
-<html>
-<body>
-<h1>Hello World</h1>
-<p>I'm hosted with GitHub Pages.</p>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yifan Liu 刘一凡 · Shanghai Jiao Tong University</title>
+<meta name="description" content="Yifan Liu (刘一凡), a PhD student at Shanghai Jiao Tong University advised by Prof. Zhouhan Lin. Research on language model training data, efficient training and multimodal learning.">
+<link rel="canonical" href="https://pussycat0700.github.io/">
+<link rel="alternate" hreflang="en" href="https://pussycat0700.github.io/">
+<link rel="alternate" hreflang="zh-CN" href="https://pussycat0700.github.io/?lang=zh">
+<meta name="theme-color" content="#fcfaf5">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Yifan Liu 刘一凡 · Shanghai Jiao Tong University">
+<meta property="og:description" content="Research on data for large language models, efficient training and multimodal learning.">
+<meta property="og:url" content="https://pussycat0700.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='17' r='12' fill='%23d56039'/%3E%3Cpath d='M2 28 Q14 13 26 27 T46 24 M2 35 Q14 20 26 34 T46 31 M2 42 Q14 27 26 41 T46 38' fill='none' stroke='%2316494a' stroke-width='3'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Yifan Liu","alternateName":"刘一凡","url":"https://pussycat0700.github.io/","jobTitle":"PhD student","affiliation":{"@type":"CollegeOrUniversity","name":"Shanghai Jiao Tong University"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Sichuan University"},"sameAs":["https://scholar.google.com/citations?user=nnD1aqEAAAAJ","https://github.com/PussyCat0700"]}
+</script>
+<script>if(new URLSearchParams(location.search).get('lang')==='zh')document.documentElement.lang='zh-CN';</script>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#fcfaf5;--ink:#172e32;--sub:#485b5e;--link:#135d60;--muted:#586968;--rule:#d1d6cd;--warm:#ad4125;--serif:Georgia,"Times New Roman","Songti SC",SimSun,serif;--sans:"Segoe UI",-apple-system,BlinkMacSystemFont,Arial,"PingFang SC","Microsoft Yahei",sans-serif}
+body{background:var(--paper);color:var(--ink);font:17px/1.58 var(--sans);margin:0}
+::selection{color:#172e32;background:#f8dac6}
+[hidden],html[lang=en] [lang=zh-CN].local,html[lang=zh-CN] [lang=en].local{display:none!important}
+a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:#9fb9b4;text-underline-offset:.19em}
+a:hover,a:focus-visible,button:hover{color:var(--warm);text-decoration-color:currentColor}
+:focus-visible{outline:2px solid var(--warm);outline-offset:5px}
+h1,h2,h3,p,figure{margin:0}
+button{cursor:pointer;color:inherit;font:inherit;background:none;border:0;padding:0}
+header,main,footer{max-width:1096px;width:87%;margin:auto}
+header,nav,footer,.section-head,.contacts,.filters{display:flex;align-items:center}
+header,footer,.section-head{justify-content:space-between;gap:20px}
+header{height:86px;border-bottom:1px solid var(--rule)}
+header a,footer a,.contacts a,.paper a,.info a{text-decoration:none;color:inherit}
+nav,.contacts{gap:30px}
+nav,footer,.contacts,.filters{font-size:15px;font-weight:550}
+.logo{display:flex;align-items:center;gap:12px;font:italic 600 29px/1 var(--serif);letter-spacing:-2px}
+.logo svg{width:45px;height:34px}
+.lang{border-left:1px solid #b7bfba;padding-left:23px;color:var(--link);white-space:nowrap}
+.lang svg{vertical-align:-4px;margin-right:7px}
+#intro{display:grid;grid-template-columns:55% 45%;padding:70px 0 72px;align-items:center}
+.bio{position:relative;z-index:1}
+h1,h2{font-family:var(--serif);font-weight:400;line-height:1.12}
+h1{font-size:clamp(62px,6.3vw,90px);letter-spacing:-.055em}
+h1 small{font-family:var(--serif);font-size:.36em;letter-spacing:.08em;margin-left:23px;vertical-align:.19em;color:var(--warm);white-space:nowrap}
+.bio p{max-width:596px}
+.who{font-size:clamp(19px,1.56vw,22px);line-height:1.52;margin-top:22px;letter-spacing:-.01em}
+.who{text-wrap:balance}
+.who a{font-weight:600}
+.who a[href*="hantek"],.who a[href*="LUMIA"],.who a[href*="www.sjtu"]{white-space:nowrap}
+.focus{margin-top:15px;font-size:18px;color:var(--sub);max-width:565px!important}
+.contacts{margin-top:27px;flex-wrap:wrap;gap:12px 26px}
+.contacts a,.info a,.paper .res a,.section-head>a,footer a{color:var(--link);display:inline-flex;align-items:center;gap:6px}
+.contacts a:hover,.info a:hover,.paper .res a:hover,.section-head>a:hover,footer a:hover,.paper h3 a:hover{color:var(--warm)}
+.arrow{display:inline-block;vertical-align:baseline;width:.8em;height:.8em;flex:none}
+.art{margin:0 -3% 0 0;pointer-events:none}
+.art svg{display:block;width:100%;height:auto}
+section+section{border-top:1px solid var(--ink);padding:30px 0 52px;scroll-margin-top:16px}
+h2{font-size:clamp(32px,3vw,43px);letter-spacing:-.04em}
+.section-head{margin-bottom:10px}
+.entry{display:grid;grid-template-columns:29% 1fr;gap:14px;padding:25px 0}
+.entry+.entry{border-top:1px solid var(--rule)}
+.entry:last-child{padding-bottom:0}
+.info{font-size:15px;color:var(--muted);line-height:1.52}
+.info strong{display:block;font-size:16px;font-weight:600;color:var(--link);margin-bottom:5px}
+h3{font-size:21px;line-height:1.34;font-weight:600;letter-spacing:-.018em}
+.entry p,.authors{margin-top:8px;color:var(--sub);text-wrap:pretty}
+.entry p{max-width:760px;font-size:16.5px}
+.paper h3{font:400 23px/1.27 var(--serif);letter-spacing:-.014em}
+.paper .authors{font-size:15px}
+.authors b{font-weight:650;color:var(--ink)}
+.paper .res{display:flex;gap:20px;font-size:14px;font-weight:600;margin-top:9px}
+.filters{gap:24px;font-size:14px}
+.filters button{color:var(--muted);padding:6px 0;border-bottom:2px solid transparent}
+.filters button:hover,.filters [aria-pressed=true]{border-color:var(--warm);color:var(--warm)}
+#education .entry{align-items:baseline}
+#education h3{font-size:18px}
+footer{border-top:1px solid var(--rule);padding:25px 0 36px;font-size:14px;color:var(--muted)}
+html[lang=zh-CN] h1{letter-spacing:.035em;font-weight:600;font-size:clamp(55px,5.7vw,78px)}
+html[lang=zh-CN] h1 small{letter-spacing:-.025em;font-weight:400;font-style:italic;font-size:.5em}
+html[lang=zh-CN] h2{font-size:32px;font-weight:600;letter-spacing:.035em}
+html[lang=zh-CN] .bio p,html[lang=zh-CN] .entry:not(.paper) p{line-height:1.8}
+html[lang=zh-CN] .bio p{max-width:550px}
+@media(max-width:950px){
+ header,main,footer{width:89%}
+ #intro{padding:50px 0;grid-template-columns:60% 40%}
+ .focus{font-size:16.5px}
+ .who{font-size:18px}
+ .contacts{gap:10px 17px}
+ .entry{grid-template-columns:27% 1fr}
+ .info{padding-right:15px}
+ .info strong{font-size:15px}
+ .art{margin-right:-6%}
+}
+@media(max-width:760px){
+ header{height:69px}
+ nav{gap:19px;font-size:14px}
+ .logo{gap:7px;font-size:24px}
+ .logo svg{width:36px}
+ .lang{padding-left:17px}
+ #intro{display:block;padding:44px 0 20px}
+ .bio p{max-width:100%!important}
+ h1{font-size:65px}
+ .art{max-width:420px;width:92%;margin:13px auto 0}
+ .art svg{height:auto;max-height:235px}
+ .contacts{margin-top:21px;font-size:15px}
+ .section-head{flex-wrap:wrap;gap:12px;margin:0 0 2px}
+ section+section{padding:24px 0 36px}
+ .entry{display:block;padding:22px 0}
+ .info{padding:0;display:flex;gap:6px 12px;flex-wrap:wrap;margin:0 0 7px;align-items:baseline;font-size:14px}
+ .info strong{margin:0}
+ .entry p{font-size:16px}
+ h3{font-size:20px}
+ .paper h3{font-size:22px}
+ .paper .authors{font-size:14px}
+ #education .info{display:block}
+}
+@media(max-width:540px){
+ .logo span,nav a[href="#education"],.lang svg{display:none}
+ nav{gap:16px}
+ .lang{padding-left:14px}
+ h1{font-size:clamp(44px,13.5vw,65px)}
+ h1 small{margin-left:14px;font-size:.38em}
+ .contacts{font-size:14px;gap:13px 20px}
+ .contacts a:first-child{flex-basis:100%}
+ .art{margin-top:8px}
+ .filters{gap:18px;font-size:14px}
+ .who{margin-top:16px}
+ .focus{margin-top:12px}
+ html[lang=zh-CN] h1{font-size:clamp(40px,12vw,54px)}
+}
+@media(max-width:360px){nav{gap:10px;font-size:13px}.lang{padding-left:10px}header{gap:10px}}
+@media print{nav,.art,.filters,footer{display:none!important}#intro{display:block;padding:20px 0}header{height:48px}.entry{break-inside:avoid}body{background:white}header,main{width:100%}}
+</style>
+</head>
+<body id="top">
+<header>
+<a class="logo" href="#top" aria-label="Yifan Liu 刘一凡">
+<svg viewBox="0 0 48 41" aria-hidden="true"><circle cx="25" cy="13" r="10.5" fill="#d56039"/><path d="M2 24 Q13 10 25 22 T46 19 M2 30 Q13 16 25 28 T46 25 M2 36 Q13 22 25 34 T46 31" stroke="#16494a" fill="none" stroke-width="2.3" stroke-linecap="round"/></svg>
+<span>YL</span></a>
+<nav>
+<a href="#research"><span class="local" lang="en">Research</span><span class="local" lang="zh-CN">研究经历</span></a>
+<a href="#publications"><span class="local" lang="en">Publications</span><span class="local" lang="zh-CN">论文成果</span></a>
+<a href="#education"><span class="local" lang="en">Education</span><span class="local" lang="zh-CN">教育背景</span></a>
+<button class="lang" type="button" hidden><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12H21.5"/></svg><span class="local" lang="en">中文</span><span class="local" lang="zh-CN">English</span></button>
+</nav>
+</header>
+<main>
+<section id="intro">
+<div class="bio">
+<h1><span class="local" lang="en">Yifan Liu<small lang="zh-CN">刘一凡</small></span><span class="local" lang="zh-CN">刘一凡<small lang="en">Yifan Liu</small></span></h1>
+<p class="who"><span class="local" lang="en">I’m a PhD student in computer science at <a href="https://en.sjtu.edu.cn/">Shanghai Jiao Tong University</a>, advised by <a href="https://hantek.github.io/">Prof. Zhouhan Lin</a> in the <a href="https://github.com/LUMIA-Group">LUMIA Lab</a>.</span><span class="local" lang="zh-CN">我是<a href="https://www.sjtu.edu.cn/">上海交通大学</a> <a href="https://github.com/LUMIA-Group">LUMIA Lab</a> 的博士生，师从<a href="https://hantek.github.io/">林洲汉教授</a>。</span></p>
+<p class="focus"><span class="local" lang="en">I study how the mix of training data affects a language model’s ability to reason, write code and answer questions. I also build tools for efficient long-context training.</span><span class="local" lang="zh-CN">我研究大模型预训练和中训练的数据配方，关注数据选择如何影响模型的推理、编程和问答能力，也研究如何提高长文本训练效率。</span></p>
+<div class="contacts">
+<a href="mailto:yifan.liu@sjtu.edu.cn"><svg aria-hidden="true" width="17" height="16" viewBox="0 0 22 18" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="1.4" y="1.75" width="19" height="14.5" rx="1.8"/><path d="m2 3 9 7 9-7"/></svg>yifan.liu@sjtu.edu.cn</a>
+<a href="https://scholar.google.com/citations?user=nnD1aqEAAAAJ&amp;hl=en">Google Scholar<svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10"/></svg></a>
+<a href="https://github.com/PussyCat0700">GitHub<svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10"/></svg></a>
+</div>
+</div>
+<figure class="art" aria-hidden="true"><svg viewBox="0 0 560 340" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="mist"><stop stop-color="white" stop-opacity="0"/><stop offset=".18" stop-color="white"/><stop offset=".81" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient><mask id="land"><path fill="url(#mist)" d="M0 0h560v340H0z"/></mask></defs>
+<circle cx="240" cy="93" r="53" fill="#d56039"/>
+<g mask="url(#land)" fill="none"><path fill="#fcfaf5" d="M0 221C92 229 108 141.8 200 156 257 164.8 301 21.4 402 80 470 119.4 497 208 560 203L560 340H0Z"/><g stroke="#568883" stroke-width="0.87">
+<path d="M0 221C92 229 108 141.8 200 156 257 164.8 301 21.4 402 80 470 119.4 497 208 560 203"/>
+<path d="M0 222C92 229 110 147.4 201 159 259 166.4 303 31.2 403 86 471 123.2 497 207 560 203"/>
+<path d="M0 223C93 230 112 151.8 203 161 261 166.8 305 41.2 403 92 471 127.2 497 207 560 203"/>
+<path d="M0 224C93 230 114 158 204 164 264 168 307 51.6 404 98 472 130.6 497 206 560 204"/>
+<path d="M0 225C94 230 116 162.4 205 166 266 168.4 309 60.5 404 103 472 133.5 497 206 560 204"/>
+<path d="M0 226C94 231 118 167.8 207 169 268 169.8 311 69.5 405 109 473 137.5 497 205 560 204"/>
+<path d="M0 227C94 231 120 171.6 208 171 270 170.6 312 79.8 405 115 473 140.8 497 204 560 205"/>
+<path d="M0 228C95 231 121 176.9 209 174 272 171.9 314 88.2 405 120 474 144.2 497 204 560 205"/>
+<path d="M0 228C95 231 123 181.2 210 176 274 172.2 316 96.5 406 125 474 146.5 497 203 560 205"/>
+<path d="M0 229C95 231 125 185.4 211 178 276 172.4 318 104.8 406 130 475 149.8 497 203 560 206"/>
+<path d="M0 230C96 231 127 190.1 213 181 278 174.1 319 113 407 135 475 152 497 202 560 206"/>
+<path d="M0 230C96 231 128 193.8 214 183 280 174.8 321 121.7 407 140 476 154.7 497 202 560 207"/>
+<path d="M0 231C96 231 130 197.3 215 185 282 175.3 322 128.4 408 144 476 156.4 497 201 560 207"/>
+<path d="M0 232C97 231 131 201.9 216 188 284 176.9 324 136.4 408 149 477 159.4 497 201 560 208"/>
+<path d="M0 232C97 231 133 205.4 217 190 286 177.4 326 143.7 409 153 477 160.7 498 200 560 208"/>
+<path d="M0 233C97 231 135 209.4 218 193 287 179.4 327 151 409 157 477 162 498 200 560 209"/>
+<path d="M0 233C98 230 136 212.9 219 195 289 179.9 329 159.3 409 162 478 164.3 498 200 560 210"/>
+<path d="M0 234C98 230 138 217.3 220 198 291 181.3 330 166 410 166 478 166 498 199 560 211"/>
+<path d="M0 234C98 229 139 221.2 221 201 293 183.2 332 173.2 410 170 479 167.2 498 199 560 212"/>
+<path d="M0 234C99 229 141 225.8 223 204 295 184.8 333 180.9 411 174 479 167.9 498 198 560 213"/>
+<path d="M0 235C99 228 143 228.6 224 206 297 185.6 335 189 411 179 480 170 498 198 560 214"/>
+<path d="M0 235C99 227 145 232.9 225 209 299 186.9 337 196.6 412 183 480 170.6 498 197 560 215"/>
+<path d="M0 235C100 227 146 237.8 226 213 301 189.8 339 204.5 412 188 481 172.5 498 197 560 216"/>
+<path d="M0 236C100 226 148 241.5 227 216 303 191.5 340 211.9 412 192 481 172.9 498 196 560 218"/>
+<path d="M0 236C100 225 150 246 229 219 305 193 342 220.8 413 197 482 173.8 498 196 560 219"/>
+<path d="M0 236C101 224 152 250.7 230 223 307 195.7 344 229 413 202 482 175 498 195 560 221"/>
+<path d="M0 236C101 223 154 254.6 231 226 310 196.6 346 236.3 414 206 483 175.3 498 195 560 222"/>
+<path d="M0 237C102 222 156 258.6 233 229 312 198.6 348 244.7 414 211 483 175.7 498 194 560 224"/>
+<path d="M0 237C102 221 158 263.7 234 233 314 200.7 350 252.9 415 216 484 176.9 498 194 560 225"/></g>
+<path fill="#fcfaf5" d="M0 180C109 194 135 61 255 147 315 190 349 226.9 416 181 473 141.9 512 135 560 164L560 340H0Z"/><g stroke="#205955" stroke-width="1.03">
+<path d="M0 180C109 194 135 61 255 147 315 190 349 226.9 416 181 473 141.9 512 135 560 164"/>
+<path d="M0 183C108 198 136 70.2 254 150 315 191.2 350 229.3 417 185 474 147.3 512 139 560 165"/>
+<path d="M0 186C107 202 137 79.8 254 153 316 191.8 351 231.7 418 189 475 152.7 513 142 560 166"/>
+<path d="M0 189C106 205 139 89.7 253 156 316 192.7 352 233.7 419 193 477 157.7 513 146 560 166"/>
+<path d="M0 192C106 209 140 97 253 158 316 192 354 235.3 419 197 478 162.3 513 149 560 167"/>
+<path d="M0 195C105 212 141 105.8 252 161 316 192.8 355 238.2 420 201 479 167.2 513 152 560 168"/>
+<path d="M0 197C104 216 142 114.3 252 164 317 193.3 356 239.6 421 204 480 171.6 514 156 560 169"/>
+<path d="M0 200C103 219 143 122.9 251 167 317 193.9 357 242.6 422 208 481 176.6 514 159 560 170"/>
+<path d="M0 202C103 222 144 129.4 251 169 317 193.4 358 244 422 211 482 180 514 162 560 171"/>
+<path d="M0 205C102 225 145 137.2 250 172 317 194.2 359 247 423 215 483 185 514 165 560 172"/>
+<path d="M0 207C101 228 146 144 250 175 317 195 360 248.5 424 218 484 189.5 514 168 560 173"/>
+<path d="M0 209C101 231 147 150.8 249 177 318 194.8 361 250 424 221 485 193 515 171 560 174"/>
+<path d="M0 212C100 233 148 158 249 180 318 195 362 252.5 425 224 486 196.5 515 174 560 175"/>
+<path d="M0 214C99 236 149 164.3 248 183 318 196.3 362 253.4 426 226 488 199.4 515 177 560 176"/>
+<path d="M0 216C98 238 150 170.4 248 185 318 195.4 363 255.4 427 229 489 203.4 515 180 560 177"/>
+<path d="M0 218C98 240 151 177.1 247 188 319 196.1 364 257 427 232 490 207 516 183 560 179"/>
+<path d="M0 220C97 243 152 183.6 247 191 319 196.6 365 258.5 428 234 491 209.5 516 186 560 180"/>
+<path d="M0 222C96 245 153 191.1 246 195 319 198.1 366 261 429 237 492 213 516 189 560 182"/>
+<path d="M0 224C96 247 154 197.4 246 198 319 198.4 367 262.6 429 240 493 216.6 516 192 560 184"/>
+<path d="M0 226C95 249 155 204.3 245 201 319 198.3 368 264.1 430 242 494 219.1 516 196 560 185"/>
+<path d="M0 228C94 252 156 211.5 245 205 320 199.5 369 266.2 431 245 495 223.2 517 199 560 187"/>
+<path d="M0 230C93 254 157 219.1 244 209 320 200.1 370 268.7 432 248 496 226.7 517 202 560 189"/>
+<path d="M0 232C93 256 158 225.3 244 212 320 200.3 372 270.2 432 251 497 230.2 517 206 560 191"/>
+<path d="M0 235C92 258 160 232.1 243 216 320 201.1 373 271.1 433 253 499 233.1 517 210 560 194"/>
+<path d="M0 237C91 261 161 239.5 243 220 321 201.5 374 274.1 434 256 500 236.1 518 213 560 196"/>
+<path d="M0 239C90 263 162 246.6 242 224 321 201.6 375 276.1 435 259 501 240.1 518 217 560 198"/></g>
+<path fill="#fcfaf5" d="M0 207C93 155 148 192.1 215 205 304 222.1 379 86.4 455 145 506 184.4 510 202 560 210L560 340H0Z"/><g stroke="#16494a" stroke-width="1.12">
+<path d="M0 207C93 155 148 192.1 215 205 304 222.1 379 86.4 455 145 506 184.4 510 202 560 210"/>
+<path d="M0 209C92 160 148 196 215 208 304 224 378 96.7 455 152 506 188.7 510 203 560 210"/>
+<path d="M0 212C92 166 148 199.6 216 211 303 225.6 377 106.4 455 158 507 192.4 511 205 560 211"/>
+<path d="M0 214C91 171 148 202.5 216 213 303 226.5 377 116 455 164 507 196 511 206 560 211"/>
+<path d="M0 216C91 176 148 206.8 216 216 303 227.8 376 126.7 455 171 508 200.7 512 207 560 211"/>
+<path d="M0 218C91 181 148 210.5 217 219 302 229.5 375 135.5 455 177 508 204.5 512 208 560 211"/>
+<path d="M0 221C90 185 148 213.4 217 221 302 230.4 375 145.4 455 183 509 208.4 513 210 560 212"/>
+<path d="M0 223C90 190 148 216.8 217 224 302 232.8 374 155.2 454 189 509 212.2 513 211 560 212"/>
+<path d="M0 225C89 195 148 219.6 218 226 301 233.6 373 163.8 454 194 510 214.8 514 212 560 212"/>
+<path d="M0 226C89 199 148 223.1 218 229 301 236.1 373 172.8 454 200 510 218.8 514 213 560 213"/>
+<path d="M0 228C88 203 148 227.4 218 232 301 237.4 372 181.2 454 205 510 221.2 514 214 560 213"/>
+<path d="M0 230C88 207 148 229.9 218 234 301 238.9 371 189.3 454 210 511 224.3 515 215 560 214"/>
+<path d="M0 232C87 211 148 233.3 219 237 300 241.3 371 197.2 454 215 511 227.2 515 216 560 215"/>
+<path d="M0 233C87 214 148 235.7 219 239 300 242.7 370 205.2 454 220 512 230.2 516 217 560 215"/>
+<path d="M0 235C87 218 148 239.2 219 242 300 245.2 369 212.7 454 224 512 231.7 516 219 560 216"/>
+<path d="M0 236C86 222 148 242.1 220 245 299 248.1 369 220.7 454 229 512 234.7 516 220 560 217"/>
+<path d="M0 238C86 225 148 245.6 220 248 299 250.6 368 229.8 454 234 513 236.8 517 221 560 218"/>
+<path d="M0 239C85 229 148 249.1 220 251 299 253.1 367 236.8 454 238 513 238.8 517 222 560 219"/>
+<path d="M0 241C85 232 148 252.6 220 254 299 255.6 367 246 454 243 513 241 517 223 560 220"/>
+<path d="M0 242C84 236 148 255.5 221 257 298 258.5 366 254.5 454 248 514 243.5 518 224 560 221"/>
+<path d="M0 244C84 239 148 259 221 260 298 261 365 263.6 453 253 514 245.6 518 226 560 223"/>
+<path d="M0 245C83 243 148 263 221 264 298 265 365 272.7 453 258 515 247.7 519 227 560 224"/>
+<path d="M0 247C83 247 148 266.5 222 267 297 267.5 364 281.3 453 263 515 250.3 519 228 560 226"/>
+<path d="M0 248C83 251 148 270.5 222 271 297 271.5 363 290.9 453 268 516 251.9 520 230 560 227"/>
+<path d="M0 250C82 254 148 273.5 222 274 297 274.5 363 300.1 453 273 516 254.1 520 231 560 229"/>
+<path d="M0 251C82 258 148 277.5 223 278 296 278.5 362 310.7 453 279 517 256.7 521 233 560 230"/>
+<path d="M0 253C81 262 148 282 223 282 296 282 361 320 453 284 517 259 521 234 560 232"/></g></g></svg></figure>
+</section>
+<section id="research">
+<div class="section-head"><h2><span class="local" lang="en">Research experience</span><span class="local" lang="zh-CN">研究经历</span></h2></div>
+<article class="entry">
+<div class="info"><strong><span class="local" lang="en">Shanghai AI Laboratory &amp; LUMIA Lab</span><span class="local" lang="zh-CN">上海人工智能实验室与 LUMIA Lab</span></strong>NCP-ArchPreview</div>
+<div><h3><span class="local" lang="en">Data mixtures and long-context training</span><span class="local" lang="zh-CN">数据配方优化与长文本训练</span></h3><p><span class="local" lang="en">I led early experiments on how model size and evaluation tasks affect the pretraining mixtures RegMix recommends. During mid-training, I helped adjust the mix to improve question answering while tracking coding and math performance. I also built a sequence packer and balanced attention workloads across devices for long-context training.</span><span class="local" lang="zh-CN">我主导了早期的 RegMix 配方搜索实验，研究模型规模和评测目标如何影响预训练配方。中训练阶段，我参与调整数据配比，改善问答表现，同时跟踪编程和数学能力的变化。在长文本训练中，我实现了序列装箱，按注意力计算量分配任务，减少填充和卡间等待。</span></p></div>
+</article>
+<article class="entry">
+<div class="info"><strong><span class="local" lang="en">Shopee</span><span class="local" lang="zh-CN">Shopee 虾皮</span></strong><span class="local" lang="en">Research intern, 2026</span><span class="local" lang="zh-CN">大模型预训练组实习生，2026</span></div>
+<div><h3><span class="local" lang="en">Generating legal questions from model errors</span><span class="local" lang="zh-CN">从模型错题出发，合成法律问答数据</span></h3><p><span class="local" lang="en">Models sometimes recalled a legal rule but missed an exception or applied it to the wrong person. I used these patterns to design case questions with plausible wrong answers, then built a pipeline to generate the questions and verify answers against the source text. The team used the resulting data in mid-training.</span><span class="local" lang="zh-CN">模型有时记得法条，却忽略了例外条件，或把责任归给了错误的主体。我据此设计案例和干扰选项，独立完成法条筛选、问题生成和答案核验。团队将这批数据用于中训练。</span></p></div>
+</article>
+<article class="entry">
+<div class="info"><strong><span class="local" lang="en">Shanghai AI Laboratory</span><span class="local" lang="zh-CN">上海人工智能实验室</span></strong><span class="local" lang="en">Research intern, 2025–2026</span><span class="local" lang="zh-CN">科研任务部大模型中心实习生，2025–2026</span></div>
+<div><h3><span class="local" lang="en">Reasoning and multimodal forgery detection</span><span class="local" lang="zh-CN">推理后训练与多模态鉴伪</span></h3><p><span class="local" lang="en">I compared training objectives for reasoning models that sample multiple solutions to a problem. I also led a project on training multimodal models to locate manipulated segments in videos.</span><span class="local" lang="zh-CN">我比较了多路采样下不同训练目标对模型推理表现的影响，也主导了多模态鉴伪研究，结合监督微调与强化学习，让模型定位视频中被篡改的片段。</span></p></div>
+</article>
+</section>
+<section id="publications">
+<div class="section-head"><h2><span class="local" lang="en">Publications</span><span class="local" lang="zh-CN">论文与技术报告</span></h2>
+<div class="filters" role="group" hidden>
+<button type="button" data-scope="all" aria-pressed="true"><span class="local" lang="en">All</span><span class="local" lang="zh-CN">全部</span></button>
+<button type="button" data-scope="first" aria-pressed="false"><span class="local" lang="en">First author</span><span class="local" lang="zh-CN">第一作者</span></button>
+<button type="button" data-scope="llm" aria-pressed="false"><span class="local" lang="en">Language models</span><span class="local" lang="zh-CN">语言模型</span></button>
+</div></div>
+<div id="papers">
+<article class="entry paper llm">
+<div class="info"><strong>arXiv</strong>2026</div>
+<div><h3><a href="https://arxiv.org/abs/2609.10715">NCP-ArchPreview Technical Report: Moving towards Latent Space Language Models through Next Concept Prediction <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10"/></svg></a></h3>
+<p class="authors">The Intern-NCP Team · <span class="local" lang="en">Data analysis</span><span class="local" lang="zh-CN">数据分析</span> · <b>Yifan Liu</b></p>
+<div class="res"><a href="https://arxiv.org/pdf/2609.10715#page=33"><span class="local" lang="en">Contributions</span><span class="local" lang="zh-CN">作者分工</span><svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10"/></svg></a></div></div>
+</article>
+<article class="entry paper llm">
+<div class="info"><strong>EMNLP</strong>2026</div>
+<div><h3><a href="https://aclanthology.org/2026.emnlp-main.2085/">Depth-Attention: Cross-Layer Value Mixing for Language Models <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10"/></svg></a></h3>
+<p class="authors">Boyi Zeng, Yiqin Hao, Zitong Wang, Shixiang Song, He Li, Feichen Song, <b>Yifan Liu</b>, Ziwei He, Xinbing Wang, Zhouhan Lin</p></div>
+</article>
+<article class="entry paper llm">
+<div class="info"><strong>arXiv</strong>2026</div>
+<div><h3><a href="https://arxiv.org/abs/2610.35544">StateLoop: Persistent State for Looped Transformers <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10"/></svg></a></h3>
+<p class="authors">Feichen Song, Boyi Zeng, He Li, Shixiang Song, Yiqin Hao, Zitong Wang, Yizhou Yang, <b>Yifan Liu</b>, Ziwei He, Zhouhan Lin</p></div>
+</article>
+<article class="entry paper llm">
+<div class="info"><strong>arXiv</strong>2026</div>
+<div><h3><a href="https://arxiv.org/abs/2610.35556">LoopFold: Parallelizing Recurrent Depth in Looped Transformers <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10"/></svg></a></h3>
+<p class="authors">Feichen Song, Boyi Zeng, Yiqin Hao, Shixiang Song, He Li, Yizhou Yang, Zitong Wang, <b>Yifan Liu</b>, Ziwei He, Zhouhan Lin</p></div>
+</article>
+<article class="entry paper llm">
+<div class="info"><strong>arXiv</strong>2026</div>
+<div><h3><a href="https://arxiv.org/abs/2610.25076">P2N: Reusing Deep Representations for Greater Effective Depth <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10"/></svg></a></h3>
+<p class="authors">Yiqin Hao, Boyi Zeng, Zitong Wang, He Li, Shixiang Song, Feichen Song, <b>Yifan Liu</b>, Ran Tao, Bryan Dai, Zhouhan Lin</p></div>
+</article>
+<article class="entry paper llm">
+<div class="info"><strong>arXiv</strong>2026</div>
+<div><h3><a href="https://arxiv.org/abs/2610.25086">Dual-Slot: From Serial Loops to Parallel Slots in Language Models <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10"/></svg></a></h3>
+<p class="authors">Yiqin Hao, Zitong Wang, Boyi Zeng, He Li, Shixiang Song, Feichen Song, <b>Yifan Liu</b>, Ran Tao, Bryan Dai, Zhouhan Lin</p></div>
+</article>
+<article class="entry paper first">
+<div class="info"><strong>ACM Multimedia</strong>2025</div>
+<div><h3><a href="https://doi.org/10.1145/3746027.3755678">Visual-informed Silent Video Identity Conversion <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10"/></svg></a></h3>
+<p class="authors"><b>Yifan Liu</b>, Yu Fang, Zhouhan Lin</p>
+<div class="res"><a href="https://pussycat0700.github.io/MuteSwap-Demo/"><span class="local" lang="en">Demo</span><span class="local" lang="zh-CN">演示</span><svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10"/></svg></a><a href="https://arxiv.org/abs/2507.00498">arXiv<svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10"/></svg></a></div></div>
+</article>
+<article class="entry paper first">
+<div class="info"><strong>Findings of NAACL</strong>2025</div>
+<div><h3><a href="https://aclanthology.org/2025.findings-naacl.130/">DiVISe: Direct Visual-Input Speech Synthesis Preserving Speaker Characteristics And Intelligibility <svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10"/></svg></a></h3>
+<p class="authors"><b>Yifan Liu</b>, Yu Fang, Zhouhan Lin</p>
+<div class="res"><a href="https://pussycat0700.github.io/DiVISe-Demo/"><span class="local" lang="en">Demo</span><span class="local" lang="zh-CN">演示</span><svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10"/></svg></a><a href="https://github.com/PussyCat0700/DiVISe"><span class="local" lang="en">Code</span><span class="local" lang="zh-CN">代码</span><svg class="arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10"/></svg></a></div></div>
+</article>
+</div>
+</section>
+<section id="education">
+<div class="section-head"><h2><span class="local" lang="en">Education</span><span class="local" lang="zh-CN">教育背景</span></h2></div>
+<article class="entry">
+<div class="info"><strong><span class="local" lang="en">2023 – Present</span><span class="local" lang="zh-CN">2023 – 至今</span></strong></div>
+<div><h3><span class="local" lang="en">Shanghai Jiao Tong University</span><span class="local" lang="zh-CN">上海交通大学</span></h3><p><span class="local" lang="en">PhD student in Computer Science and Technology</span><span class="local" lang="zh-CN">计算机科学与技术，博士在读</span></p></div>
+</article>
+<article class="entry">
+<div class="info"><strong>2019 – 2023</strong></div>
+<div><h3><span class="local" lang="en">Sichuan University</span><span class="local" lang="zh-CN">四川大学</span></h3><p><span class="local" lang="en">Bachelor of Engineering in Software Engineering</span><span class="local" lang="zh-CN">软件工程，工学学士</span></p></div>
+</article>
+</section>
+</main>
+<footer><span>© <span class="local" lang="en">Yifan Liu</span><span class="local" lang="zh-CN">刘一凡</span></span><a href="#top"><span class="local" lang="en">Back to top</span><span class="local" lang="zh-CN">回到顶部</span> ↑</a></footer>
+<script>
+const language = document.querySelector('.lang');
+const filters = document.querySelector('.filters');
+language.hidden = filters.hidden = false;
+function setLabels() {
+  const zh = document.documentElement.lang === 'zh-CN';
+  document.title = zh ? '刘一凡 Yifan Liu · 上海交通大学' : 'Yifan Liu 刘一凡 · Shanghai Jiao Tong University';
+  filters.setAttribute('aria-label', zh ? '筛选论文' : 'Filter publications');
+  language.setAttribute('aria-label', zh ? 'Switch to English' : '切换到中文');
+}
+setLabels();
+language.addEventListener('click', () => {
+  const toChinese = document.documentElement.lang === 'en';
+  const url = new URL(location.href);
+  if (toChinese) url.searchParams.set('lang','zh');
+  else url.searchParams.delete('lang');
+  document.documentElement.lang = toChinese ? 'zh-CN' : 'en';
+  setLabels();
+  if (location.protocol !== 'file:') history.replaceState(null,'',url);
+});
+filters.querySelectorAll('button').forEach(button => {
+  button.addEventListener('click', () => {
+    const scope = button.dataset.scope;
+    filters.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b === button)));
+    document.querySelectorAll('.paper').forEach(p => {
+      p.hidden = scope !== 'all' && !p.classList.contains(scope);
+    });
+  });
+});
+</script>
 </body>
 </html>
